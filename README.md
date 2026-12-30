@@ -10,8 +10,8 @@ Full-stack developer (MERN) and final-year B.Tech CSE student at Galgotias Colle
 
 | Project | What it does | Stack |
 | --- | --- | --- |
-| [**Evolve**](https://github.com/16ritikpandey/Evolve) · [Live](https://evolve-website-wheat.vercel.app) | Platform connecting student innovators with mentors and investors: role-based dashboards, real-time chat, and AI matching with Gemini embeddings | React 19, Express 5, MongoDB, Socket.IO, Gemini |
-| [**ECART**](https://github.com/16ritikpandey/ECART) · [Live](https://ecart-nu-indol.vercel.app) | E-commerce store with an admin dashboard, Razorpay payments and voice-controlled navigation | React 19, Express 5, MongoDB, Razorpay, Cloudinary |
+| [**Evolve**](https://github.com/16ritikpandey/Evolve) · [Live](https://evolve-iota-peach.vercel.app) | Platform connecting student innovators with mentors and investors: role-based dashboards, real-time chat, and AI matching with Gemini embeddings | React 19, Express 5, MongoDB, Socket.IO, Gemini |
+| [**ECART**](https://github.com/16ritikpandey/ECART) · [Live](https://ecart-nu-indol.vercel.app) · [Admin](https://ecart-admin-ritik.vercel.app) | E-commerce store with an admin dashboard, Razorpay payments and voice-controlled navigation | React 19, Express 5, MongoDB, Razorpay, Cloudinary |
 | [**AI Resume Analyser**](https://github.com/16ritikpandey/ai-resume-analyser-and-builder) | Compares a resume with a job description, then gives a match score, skill gaps, interview questions and a tailored resume PDF | React 19, Express 5, MongoDB, Gemini, Puppeteer |
 
 ## Experience
